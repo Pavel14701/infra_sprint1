@@ -1,4 +1,4 @@
-IP: 51.250.15.128;
+IP: 89.169.141.124;
 name_kittygram: https://pavel-kittygram.duckdns.org;
 name_taski: https://pavel-taski.duckdns.org;
 login: pavel14701;
